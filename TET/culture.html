@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Văn Hóa Tết Gia LaI</title>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="./image/logo.png" class="logo" width="100px"></a>
+        <div class="bar"><i class="fa fa-bars"></i></div>
+        <ul class="menu">
+            <li><a href="index.html">Trang&nbsp;Chủ</a></li>
+            <li><a href="about.html">Giới&nbsp;Thiệu</a></li>
+            <li><a href="tradition.html">Phong&nbsp;Tục</a></li>
+            <li><a href="food.html">Ẩm&nbsp;Thực</a></li>
+            <li><a href="culture.html">Văn&nbsp;Hóa</a></li>
+            <li><a href="albums.html">Hình&nbsp;Ảnh&nbsp;&&nbsp;Video</a></li>
+            <li><a href="stories.html">Câu&nbsp;Chuyện</a></li>
+            <li><a href="contact.html">Liên&nbsp;Hệ</a></li>
+        </ul>
+    </header> 
+    <main>
+    <section class="culture-hero">
+        <h1>VĂN HÓA - SINH HOẠT NGÀY TẾT GIA LAI</h1>
+        <p>Những nét đẹp truyền thống trong đời sống tinh thần của người dân Gia Lai và Việt Nam mỗi dịp xuân về.</p>
+    </section>
+    <!-- TRÒ CHƠI DÂN GIAN -->
+<section class="culture-grid">
+    
+    <div class="culture-card large">
+        <img src="./image/trochoi.jpg">
+        <div class="culture-content">
+            <h2>Trò chơi dân gian</h2>
+            <p>Đánh đu, kéo co, cờ người, nhảy sạp… là những hoạt động không thể thiếu trong ngày hội xuân. 
+            Đây không chỉ là trò chơi mà còn là cách gắn kết cộng đồng, thể hiện tinh thần đoàn kết và niềm vui đầu năm mới.</p>
+        </div>
+    </div>
+
+    <div class="culture-card">
+        <img src="./image/lehoi.jpg">
+        <div class="culture-content">
+            <h3>Lễ hội – Hội làng</h3>
+            <p>Các lễ hội đầu xuân được tổ chức trang trọng với phần lễ và phần hội. 
+            Người dân cầu mong một năm mưa thuận gió hòa, mùa màng bội thu.</p>
+        </div>
+    </div>
+
+    <div class="culture-card">
+        <img src="./image/choque.jpg">
+        <div class="culture-content">
+            <h3>Không khí chợ quê ngày Tết</h3>
+            <p>Chợ Tết nhộn nhịp sắc đỏ của hoa mai, hoa đào, bánh mứt, tiếng cười nói rộn ràng tạo nên bức tranh xuân ấm áp.</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- TIMELINE TẾT -->
+<section class="culture-timeline">
+    <h2>Nhịp sinh hoạt ngày Tết</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <span>28-29 Tết</span>
+            <p>Dọn dẹp nhà cửa, gói bánh chưng, chuẩn bị mâm cỗ.</p>
+        </div>
+        <div class="timeline-item">
+            <span>Đêm Giao Thừa</span>
+            <p>Cúng tổ tiên, xem pháo hoa, cầu mong năm mới an lành.</p>
+        </div>
+        <div class="timeline-item">
+            <span>Mùng 1 - Mùng 6</span>
+            <p>Chúc Tết, lì xì, tham gia lễ hội và vui chơi xuân.</p>
+        </div>
+    </div>
+</section>
+<section class="culture-banner-img">
+    <img src="./image/xuan.jpg">
+    <div class="overlay-text">
+        <h2>Tết – Sự Gắn Kết Và Yêu Thương</h2>
+    </div>
+</section>
+    </main>
+     <footer>
+        <div class="footer-info">
+            <a href="index.html"><img src="./image/logo.png" class="logo" width="200px"></a>
+            <div class="footer-col">
+                <h3>TẾT GIA LAI</h3>
+                <p>"Trang web giới thiệu về Tết của người dân Gia Lai, Việt Nam. Tết là dịp lễ quan trọng nhất trong năm đối với người Việt, và trang web này sẽ cung cấp thông tin về phong tục, nghi lễ, ẩm thực và văn hóa liên quan đến Tết ở Gia Lai."</p><br>
+                <p> </p>
+                <h3>LIÊN HỆ</h3>
+                <p>Số điện thoại: 0899385159</p>
+                <p>Email: nguyenhuy@gmail.com</p>
+                <p>Địa chỉ: Huyện K'Bang, Tỉnh Gia Lai</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Tết Gia Lai - Tết của Nguyễn Huy.</p>
+        </div>
+</footer>
+    <script>
+        const bar = document.querySelector('.bar');
+        const menu = document.querySelector('.menu');
+        bar.addEventListener('click', () => {
+            menu.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>

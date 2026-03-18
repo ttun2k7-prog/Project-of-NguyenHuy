@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Hình Ảnh & Video</title>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="./image/logo.png" class="logo" width="100px"></a>
+        <div class="bar"><i class="fa fa-bars"></i></div>
+        <ul class="menu">
+            <li><a href="index.html">Trang&nbsp;Chủ</a></li>
+            <li><a href="about.html">Giới&nbsp;Thiệu</a></li>
+            <li><a href="tradition.html">Phong&nbsp;Tục</a></li>
+            <li><a href="food.html">Ẩm&nbsp;Thực</a></li>
+            <li><a href="culture.html">Văn&nbsp;Hóa</a></li>
+            <li><a href="albums.html">Hình&nbsp;Ảnh&nbsp;&&nbsp;Video</a></li>
+            <li><a href="stories.html">Câu&nbsp;Chuyện</a></li>
+            <li><a href="contact.html">Liên&nbsp;Hệ</a></li>
+        </ul>
+    </header> 
+    <main>
+<section class="albums-hero">
+    <h1>Hình Ảnh & Video Tết Quê</h1>
+    <p>Lưu giữ những khoảnh khắc Tết xưa – Tết nay tại Gia Lai</p>
+</section>
+
+<!-- ALBUM ẢNH -->
+<section class="photo-album">
+    <h2>Hình ảnh Tết xưa – Tết nay</h2>
+
+    <div class="photo-grid">
+          <div class="tour-item">
+            <img src="./image/Tetxua1.jpg">
+            <h3></h3>
+        </div>
+        <div class="photo-item">
+            <img src="./image/Tetxua2.jpg">
+            <h3></h3>
+        </div>
+
+        <div class="photo-item">
+            <img src="./image/Tetxua3.jpg">
+            <h3></h3>
+        </div>
+        <div class="photo-item">
+            <img src="./image/Tetxua4.jpg">
+            <h3></h3>
+        </div>
+        <div class="photo-item">
+            <img src="./image/Tetxua5.jpg">
+            <h3></h3>
+        </div>
+        <div class="photo-item">
+            <img src="./image/Tetxua6.jpg">
+            <h3></h3>
+        </div>
+          <div class="photo-item">
+            <img src="./image/Tetxua10.jpg">
+            <h3></h3>
+        </div>
+        <div class="photo-item">
+            <img src="./image/Tetxua8.jpg">
+            <h3></h3>
+        </div>
+        <div class="photo-item">
+            <img src="./image/Tetxua7.jpg">
+            <h3></h3>
+        </div>
+         
+    </div>
+</section>
+
+<!-- VIDEO -->
+<section class="video-section">
+    <h2>Video Tết quê</h2>
+
+    <div class="video-grid">
+        <div class="video-item">
+            <video controls>
+                <source src="./image/Video1.mp4" type="video/mp4">
+            </video>
+            <p>Gói bánh chưng ngày Tết</p>
+        </div>
+
+        <div class="video-item">
+            <video controls>
+                <source src="./image/Video2.mp4" type="video/mp4">
+            </video>
+            <p>Không khí chợ Tết</p>
+        </div>
+
+        <div class="video-item">
+            <video controls>
+                <source src="./image/Video3.mp4" type="video/mp4">
+            </video>
+            <p>Khoảnh khắc giao thừa</p>
+        </div>
+    </div>
+</section>
+</section>
+    </main>
+     <footer>
+        <div class="footer-info">
+            <a href="index.html"><img src="./image/logo.png" class="logo" width="200px"></a>
+            <div class="footer-col">
+                <h3>TẾT GIA LAI</h3>
+                <p>"Trang web giới thiệu về Tết của người dân Gia Lai, Việt Nam. Tết là dịp lễ quan trọng nhất trong năm đối với người Việt, và trang web này sẽ cung cấp thông tin về phong tục, nghi lễ, ẩm thực và văn hóa liên quan đến Tết ở Gia Lai."</p><br>
+                <p> </p>
+                <h3>LIÊN HỆ</h3>
+                <p>Số điện thoại: 0899385159</p>
+                <p>Email: nguyenhuy@gmail.com</p>
+                <p>Địa chỉ: Huyện K'Bang, Tỉnh Gia Lai</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Tết Gia Lai - Tết của Nguyễn Huy.</p>
+        </div>
+</footer>
+    <script>
+        const bar = document.querySelector('.bar');
+        const menu = document.querySelector('.menu');
+        bar.addEventListener('click', () => {
+            menu.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>
